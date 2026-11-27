@@ -58,6 +58,12 @@
   margin-top: 5pt;
 }
 
+.header .jobTitle {
+  margin-top: 3pt;
+  font-size: 12pt;
+  font-weight: 600;
+}
+
 .links {
   display: flex;
   flex-wrap: wrap;

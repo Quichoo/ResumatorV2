@@ -40,6 +40,8 @@ export default function ResumeDocument({ resume }: ResumeDocumentProps) {
       <header className={classes.header}>
         <h1>{resume.profile.fullName}</h1>
 
+        <p className={classes.jobTitle}>{resume.job.targetRole}</p>
+
         <p>
           {[
             resume.profile.contactEmail,

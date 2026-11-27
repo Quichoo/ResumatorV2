@@ -28,6 +28,12 @@ const styles = StyleSheet.create({
     fontSize: 20,
     fontFamily: "Helvetica-Bold",
     lineHeight: 1.2,
+    marginBottom: 2,
+  },
+  jobTitle: {
+    fontSize: 12,
+    fontFamily: "Helvetica-Bold",
+    lineHeight: 1.2,
     marginBottom: 8,
   },
   contact: {
@@ -153,6 +159,8 @@ export default function ResumePdfDocument({ resume }: ResumePdfDocumentProps) {
       <Page size="A4" style={styles.page}>
         <View style={styles.header} wrap={false}>
           <Text style={styles.name}>{resume.profile.fullName}</Text>
+
+          <Text style={styles.jobTitle}>{resume.job.targetRole}</Text>
 
           <Text style={styles.contact}>
             {[
